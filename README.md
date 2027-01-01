@@ -1,16 +1,16 @@
-## Hi there 👋
+# Livio Andrea Acerbo
 
-<!--
-**lacer2k/lacer2k** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI, innovation, and strategy fused to build ethical, impactful ventures.
 
-Here are some ideas to get you started:
+Founder of Acerbo.AI · Milan, Italy
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Find me
+
+- [Acerbo.AI — official website](https://www.acerbo.ai)
+- [Livio Andrea Acerbo — personal website](https://www.acerbo.me)
+- [Livio Andrea Acerbo on LinkedIn](https://www.linkedin.com/in/lacerbo/)
+- [Livio Andrea Acerbo on X](https://x.com/lacer2k77)
+- [Livio Acerbo on YouTube](https://www.youtube.com/@LivioAcerbo)
+- [Livio Andrea Acerbo on Instagram](https://www.instagram.com/lacer2k)
+- [Acerbo.AI on TikTok](https://www.tiktok.com/@acerbo.ai)
+- [Acerbo.AI on LinkedIn](https://www.linkedin.com/company/acerbo-ai)
